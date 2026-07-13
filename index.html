@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxe Care - Премиальная косметика и уход за кожей</title>
+    <meta name="description" content="Luxe Care — премиальная косметика и средства для домашнего ухода. Кремы, сыворотки, натуральный уход за кожей лица и тела с доставкой.">
+    <meta property="og:title" content="Luxe Care - Премиальная косметика">
+    <meta property="og:description" content="Косметика и средства для домашнего ухода, созданные для вашей безупречной кожи.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌿</text></svg>">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading оверлей -->
+    <div id="pageLoader" class="page-loader">
+        <div class="loader-logo">Luxe Care</div>
+    </div>
+
+    <!-- Скролл прогресс -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Кнопка наверх -->
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Наверх">↑</button>
+
+    <!-- Фоновые элементы для эффекта -->
+<div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+<div class="cosmetic-item cosmetic-2" data-speed="0.3">
+            <svg viewBox="0 0 100 100" class="cosmetic-svg">
+                <rect x="35" y="20" width="30" height="60" rx="5" fill="rgba(147, 197, 253, 0.3)" stroke="rgba(147, 197, 253, 0.5)" stroke-width="2"/>
+                <rect x="40" y="10" width="20" height="15" rx="2" fill="rgba(147, 197, 253, 0.2)"/>
+            </svg>
+        </div>
+        <div class="cosmetic-item cosmetic-3" data-speed="0.25">
+            <svg viewBox="0 0 100 100" class="cosmetic-svg">
+                <path d="M50 15 L30 40 L30 80 L70 80 L70 40 Z" fill="rgba(196, 181, 253, 0.3)" stroke="rgba(196, 181, 253, 0.5)" stroke-width="2"/>
+                <rect x="45" y="5" width="10" height="15" fill="rgba(196, 181, 253, 0.2)"/>
+            </svg>
+        </div>
+        <div class="cosmetic-item cosmetic-4" data-speed="0.35">
+            <svg viewBox="0 0 100 100" class="cosmetic-svg">
+                <circle cx="50" cy="50" r="35" fill="rgba(201, 169, 110, 0.3)" stroke="rgba(201, 169, 110, 0.5)" stroke-width="2"/>
+                <circle cx="50" cy="50" r="20" fill="rgba(201, 169, 110, 0.2)"/>
+            </svg>
+        </div>
+        <div class="cosmetic-item cosmetic-5" data-speed="0.28">
+            <svg viewBox="0 0 100 100" class="cosmetic-svg">
+                <rect x="30" y="25" width="40" height="55" rx="8" fill="rgba(147, 197, 253, 0.3)" stroke="rgba(147, 197, 253, 0.5)" stroke-width="2"/>
+                <rect x="35" y="15" width="30" height="12" rx="3" fill="rgba(147, 197, 253, 0.2)"/>
+            </svg>
+        </div>
+        <div class="cosmetic-item cosmetic-6" data-speed="0.32">
+            <svg viewBox="0 0 100 100" class="cosmetic-svg">
+                <ellipse cx="50" cy="55" rx="30" ry="40" fill="rgba(196, 181, 253, 0.3)" stroke="rgba(196, 181, 253, 0.5)" stroke-width="2"/>
+                <ellipse cx="50" cy="20" rx="20" ry="6" fill="rgba(196, 181, 253, 0.2)"/>
+            </svg>
+        </div>
+    </div>
+
+    <!-- Навигация -->
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <a href="#" class="logo">Luxe Care</a>
+            <ul class="nav-links">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Главная</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#products" class="nav-link">
+                        Продукция
+                        <svg class="dropdown-arrow" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </a>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-content">
+                            <div class="dropdown-section">
+                                <h4>Лицо</h4>
+                                <ul>
+                                    <li><a href="#">Увлажнение</a></li>
+                                    <li><a href="#">Очищение</a></li>
+                                    <li><a href="#">Антивозрастной уход</a></li>
+                                    <li><a href="#">Сыворотки</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown-section">
+                                <h4>Тело</h4>
+                                <ul>
+                                    <li><a href="#">Кремы и масла</a></li>
+                                    <li><a href="#">Скрабы</a></li>
+                                    <li><a href="#">Маски</a></li>
+                                    <li><a href="#">Антицеллюлитные</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown-section">
+                                <h4>Волосы</h4>
+                                <ul>
+                                    <li><a href="#">Шампуни</a></li>
+                                    <li><a href="#">Кондиционеры</a></li>
+                                    <li><a href="#">Маски</a></li>
+                                    <li><a href="#">Масла</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown-section featured">
+                                <h4>Хиты продаж</h4>
+                                <div class="featured-products">
+                                    <div class="mini-product">
+                                        <div class="mini-product-image"></div>
+                                        <div class="mini-product-info">
+                                            <p class="mini-product-name">Ночной крем</p>
+                                            <p class="mini-product-price">3 290 ₽</p>
+                                        </div>
+                                    </div>
+                                    <div class="mini-product">
+                                        <div class="mini-product-image"></div>
+                                        <div class="mini-product-info">
+                                            <p class="mini-product-name">Сыворотка C</p>
+                                            <p class="mini-product-price">3 490 ₽</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#home" class="nav-link">
+                        Домашний уход
+                        <svg class="dropdown-arrow" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </a>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-content">
+                            <div class="dropdown-section">
+                                <h4>Уход за лицом</h4>
+                                <ul>
+                                    <li><a href="#">Очищение</a></li>
+                                    <li><a href="#">Тонизирование</a></li>
+                                    <li><a href="#">Питание</a></li>
+                                    <li><a href="#">Маски</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown-section">
+                                <h4>Уход за телом</h4>
+                                <ul>
+                                    <li><a href="#">Скрабирование</a></li>
+                                    <li><a href="#">Обертывания</a></li>
+                                    <li><a href="#">Массаж</a></li>
+                                    <li><a href="#">SPA процедуры</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown-section">
+                                <h4>Наборы</h4>
+                                <ul>
+                                    <li><a href="#">Базовый набор</a></li>
+                                    <li><a href="#">Премиум набор</a></li>
+                                    <li><a href="#">Подарочный набор</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">О нас</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#reviews" class="nav-link">Отзывы</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Контакты</a>
+                </li>
+            </ul>
+            <div class="nav-actions">
+                <button class="search-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <button class="cart-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Главная секция -->
+    <section id="home" class="hero">
+        <div class="hero-layout">
+            <div class="hero-photo hero-photo-left">
+                <img src="hero-left.jpg" alt="Luxe Care">
+            </div>
+            <div class="hero-center">
+                <span class="hero-label">Премиальный уход</span>
+                <h1 class="hero-title">Откройте<br>красоту</h1>
+                <p class="hero-subtitle">Косметика и средства для домашнего ухода,<br>созданные для вашей безупречной кожи</p>
+                <button class="cta-button" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">Открыть каталог</button>
+            </div>
+            <div class="hero-photo hero-photo-right">
+                <img src="hero-right.jpg" alt="Luxe Care">
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция продукции -->
+    <section id="products" class="products">
+        <h2 class="section-title">Наши продукты</h2>
+        <div class="category-filters">
+            <button class="category-btn active" data-category="all">Все продукты</button>
+            <button class="category-btn" data-category="face">Лицо</button>
+            <button class="category-btn" data-category="body">Тело</button>
+            <button class="category-btn" data-category="hair">Волосы</button>
+        </div>
+        <div class="products-grid">
+            <div class="product-card glass-card" data-product-id="1" data-volumes='["30 мл", "50 мл", "100 мл"]'>
+                <div class="product-image">
+                    <img src="Cream.jpg" alt="Увлажняющий крем">
+                    <button class="product-quick-view">👁 Быстрый просмотр</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Лицо</div>
+                    <h3 class="product-name">Увлажняющий крем</h3>
+                    <span class="product-price-from">от </span><span class="product-price">2 990 ₽</span>
+                    <span class="product-volume">50 мл</span>
+                    <button class="card-add-to-cart">В корзину</button>
+                </div>
+            </div>
+
+            <div class="product-card glass-card" data-product-id="2" data-volumes='["20 мл", "30 мл"]'>
+                <div class="product-image">
+                    <img src="vitamin c serum.jpg" alt="Сыворотка с витамином C">
+                    <button class="product-quick-view">👁 Быстрый просмотр</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Лицо</div>
+                    <h3 class="product-name">Сыворотка с витамином C</h3>
+                    <span class="product-price-from">от </span><span class="product-price">3 490 ₽</span>
+                    <span class="product-volume">30 мл</span>
+                    <button class="card-add-to-cart">В корзину</button>
+                </div>
+            </div>
+
+            <div class="product-card glass-card" data-product-id="3" data-volumes='["50 мл", "100 мл"]'>
+                <div class="product-image">
+                    <img src="night cream.jpg" alt="Ночной восстанавливающий крем">
+                    <button class="product-quick-view">👁 Быстрый просмотр</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Лицо</div>
+                    <h3 class="product-name">Ночной восстанавливающий крем</h3>
+                    <span class="product-price-from">от </span><span class="product-price">3 290 ₽</span>
+                    <span class="product-volume">50 мл</span>
+                    <button class="card-add-to-cart">В корзину</button>
+                </div>
+            </div>
+
+            <div class="product-card glass-card" data-product-id="4" data-volumes='["150 мл", "250 мл"]'>
+                <div class="product-image">
+                    <img src="face gel.jpg" alt="Очищающий гель">
+                    <button class="product-quick-view">👁 Быстрый просмотр</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Лицо</div>
+                    <h3 class="product-name">Очищающий гель</h3>
+                    <span class="product-price-from">от </span><span class="product-price">1 490 ₽</span>
+                    <span class="product-volume">150 мл</span>
+                    <button class="card-add-to-cart">В корзину</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция о нас -->
+    <section id="about" class="about">
+        <div class="about-content glass-card">
+            <h2>О Luxe Care</h2>
+            <p>Мы создаем премиальную косметику, используя только натуральные ингредиенты и передовые научные разработки. Наша миссия — помочь вам раскрыть естественную красоту вашей кожи.</p>
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">🌿</div>
+                    <h3>Натуральные ингредиенты</h3>
+                    <p>Только безопасные и эффективные компоненты</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🔬</div>
+                    <h3>Научный подход</h3>
+                    <p>Клинически доказанная эффективность</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">✨</div>
+                    <h3>Премиум качество</h3>
+                    <p>Стандарты высшего класса</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция отзывов -->
+    <section class="reviews-section" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Отзывы покупателей</h2>
+                <p class="section-subtitle">Что говорят о нас наши клиенты</p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card animate-on-scroll">
+                    <div class="review-header">
+                        <div class="reviewer-avatar" style="background: linear-gradient(135deg, #c9a96e, #e8d5b7);">А</div>
+                        <div class="reviewer-info">
+                            <h4 class="reviewer-name">Анна Соколова</h4>
+                            <div class="review-stars">★★★★★</div>
+                        </div>
+                    </div>
+                    <p class="review-text">«Увлажняющий крем — просто находка! Кожа после первого применения стала мягкой и сияющей. Аромат нежный, не раздражает. Буду заказывать снова и снова.»</p>
+                    <span class="review-date">15 мая 2026</span>
+                </div>
+
+                <div class="review-card animate-on-scroll">
+                    <div class="review-header">
+                        <div class="reviewer-avatar" style="background: linear-gradient(135deg, #93c5fd, #bfdbfe);">М</div>
+                        <div class="reviewer-info">
+                            <h4 class="reviewer-name">Мария Петрова</h4>
+                            <div class="review-stars">★★★★★</div>
+                        </div>
+                    </div>
+                    <p class="review-text">«Сыворотка с витамином C — лучшее, что я пробовала. За две недели заметно выровнялся тон лица, пигментные пятна стали светлее. Качество на уровне люксовых брендов!»</p>
+                    <span class="review-date">2 июня 2026</span>
+                </div>
+
+                <div class="review-card animate-on-scroll">
+                    <div class="review-header">
+                        <div class="reviewer-avatar" style="background: linear-gradient(135deg, #c4b5fd, #ddd6fe);">Е</div>
+                        <div class="reviewer-info">
+                            <h4 class="reviewer-name">Елена Власова</h4>
+                            <div class="review-stars">★★★★☆</div>
+                        </div>
+                    </div>
+                    <p class="review-text">«Ночной восстанавливающий крем превзошёл ожидания. Утром кожа выглядит отдохнувшей. Доставка быстрая, упаковка красивая — приятно получать такой заказ.»</p>
+                    <span class="review-date">10 июня 2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция контактов -->
+    <section id="contact" class="contact">
+        <div class="contact-content glass-card">
+            <h2>Свяжитесь с нами</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                    <p>info@luxecare.ru</p>
+                </div>
+                <div class="contact-item">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    <p>+7 (999) 123-45-67</p>
+                </div>
+                <div class="contact-item">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <p>Москва, Россия</p>
+                </div>
+            </div>
+            <form class="contact-form" id="contact-form">
+                <div class="form-group">
+                    <label for="name">Ваше имя</label>
+                    <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="example@mail.ru" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Ваше сообщение</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Введите ваше сообщение..." required></textarea>
+                </div>
+                <button type="submit" class="submit-button">Отправить</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer glass-card">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Luxe Care</h3>
+                <p>Премиальная косметика для вашей красоты</p>
+            </div>
+            <div class="footer-section">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#products">Продукция</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#reviews">Отзывы</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Контакты</h4>
+                <ul>
+                    <li>info@luxecare.ru</li>
+                    <li>+7 (999) 123-45-67</li>
+                    <li>Москва, Россия</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Luxe Care. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- Корзина (Cart Drawer) -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Корзина</h3>
+            <button class="cart-close" id="cartClose">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Товары будут добавляться через JS -->
+        </div>
+        <div class="cart-footer">
+            <div class="promo-section">
+                <div class="promo-input-wrapper">
+                    <input type="text" id="promoInput" placeholder="Введите промокод">
+                    <button id="promoApply">Применить</button>
+                </div>
+                <div class="promo-message" id="promoMessage"></div>
+            </div>
+            <div class="cart-total">
+                <span class="total-label">Итого:</span>
+                <div class="total-prices">
+                    <span class="total-price" id="totalPrice">0 ₽</span>
+                    <span class="total-price-discounted" id="totalPriceDiscounted"></span>
+                </div>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">Оформить заказ →</button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="checkout-modal" id="checkoutModal">
+        <div class="checkout-overlay" id="checkoutOverlay"></div>
+        <div class="checkout-content">
+            <button class="checkout-close" id="checkoutClose">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="checkout-steps">
+                <div class="step-indicator">
+                    <span class="step active" data-step="1">①</span>
+                    <span class="step-label">Доставка</span>
+                </div>
+                <div class="step-indicator">
+                    <span class="step" data-step="2">②</span>
+                    <span class="step-label">Оплата</span>
+                </div>
+                <div class="step-indicator">
+                    <span class="step" data-step="3">③</span>
+                    <span class="step-label">Подтверждение</span>
+                </div>
+            </div>
+            
+            <!-- Шаг 1: Доставка -->
+            <div class="checkout-step active" data-step="1">
+                <h3>Доставка</h3>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Имя</label>
+                        <input type="text" id="checkoutFirstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Фамилия</label>
+                        <input type="text" id="checkoutLastName" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Телефон</label>
+                    <input type="tel" id="checkoutPhone" required>
+                </div>
+                <div class="form-group">
+                    <label>Город</label>
+                    <input type="text" id="checkoutCity" required>
+                </div>
+                <div class="form-group">
+                    <label>Адрес</label>
+                    <input type="text" id="checkoutAddress" required>
+                </div>
+                <div class="delivery-methods">
+                    <div class="delivery-method" data-method="courier">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="1" y="3" width="15" height="13"></rect>
+                            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                            <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                            <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                        </svg>
+                        <div>
+                            <h4>Курьер</h4>
+                            <span>1-3 дня</span>
+                        </div>
+                    </div>
+                    <div class="delivery-method" data-method="pickup">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg>
+                        <div>
+                            <h4>Самовывоз</h4>
+                            <span>Бесплатно</span>
+                        </div>
+                    </div>
+                </div>
+                <button class="next-step-btn" data-next="2">Далее →</button>
+            </div>
+
+            <!-- Шаг 2: Оплата -->
+            <div class="checkout-step" data-step="2">
+                <h3>Оплата</h3>
+                <div class="payment-methods">
+                    <div class="payment-method" data-method="card">
+                        <span class="payment-icon">💳</span>
+                        <span>Карта онлайн</span>
+                    </div>
+                    <div class="payment-method" data-method="cash">
+                        <span class="payment-icon">💵</span>
+                        <span>Наличными при получении</span>
+                    </div>
+                    <div class="payment-method" data-method="erip">
+                        <span class="payment-icon">📱</span>
+                        <span>ЕРИП</span>
+                    </div>
+                </div>
+                <div class="order-summary">
+                    <h4>Ваш заказ</h4>
+                    <div class="summary-items" id="summaryItems"></div>
+                    <div class="summary-promo" id="summaryPromo"></div>
+                    <div class="summary-total">
+                        <span>Итого:</span>
+                        <span id="summaryTotal">0 ₽</span>
+                    </div>
+                </div>
+                <div class="step-buttons">
+                    <button class="prev-step-btn" data-prev="1">← Назад</button>
+                    <button class="confirm-order-btn">Подтвердить заказ</button>
+                </div>
+            </div>
+
+            <!-- Шаг 3: Подтверждение -->
+            <div class="checkout-step" data-step="3">
+                <div class="confirmation-content">
+                    <div class="success-checkmark">
+                        <svg viewBox="0 0 52 52">
+                            <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none"/>
+                            <path class="checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+                        </svg>
+                    </div>
+                    <h3>Заказ оформлен!</h3>
+                    <p>Спасибо за покупку! Наш менеджер свяжется с вами в ближайшее время для подтверждения.</p>
+                    <button class="return-to-shop-btn" id="returnToShopBtn">Вернуться в магазин</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Popup быстрого просмотра -->
+    <div class="product-popup-overlay" id="productPopupOverlay"></div>
+    <div class="product-popup" id="productPopup">
+        <button class="popup-close" id="popupClose">×</button>
+        <div class="popup-image-wrap">
+            <img src="" alt="" id="popupImage" class="popup-image">
+        </div>
+        <div class="popup-info">
+            <span class="popup-category" id="popupCategory"></span>
+            <h2 class="popup-name" id="popupName"></h2>
+            <p class="popup-description" id="popupDescription"></p>
+            <div class="popup-volume-section">
+                <span class="popup-volume-label">Объём:</span>
+                <div class="popup-volumes" id="popupVolumes"></div>
+            </div>
+            <div class="popup-price-row">
+                <span class="popup-price" id="popupPrice"></span>
+            </div>
+            <button class="popup-add-to-cart" id="popupAddToCart">В корзину</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
